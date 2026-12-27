@@ -1,0 +1,108 @@
+<group name="local,pfsense,">
+
+    <rule id="900511" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000001</field>
+        <description>Ignore pfSense rule ID 1000000001.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900511" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000002</field>
+        <description>Ignore pfSense rule ID 1000000002.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900511" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000003</field>
+        <description>Ignore pfSense rule ID 1000000003.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900512" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000004</field>
+        <description>Ignore pfSense rule ID 1000000004.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900500" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000101</field>
+        <description>Ignore pfSense rule ID 1000000101.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900501" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000102</field>
+        <description>Ignore pfSense rule ID 1000000102.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900502" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000103</field>
+        <description>Ignore pfSense rule ID 1000000103.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900503" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000104</field>
+        <description>Ignore pfSense rule ID 1000000104.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900504" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000105</field>
+        <description>Ignore pfSense rule ID 1000000105.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900505" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000106</field>
+        <description>Ignore pfSense rule ID 1000000106.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900506" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000114</field>
+        <description>Ignore pfSense rule ID 1000000114.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900507" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000115</field>
+        <description>Ignore pfSense rule ID 1000000115.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900508" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000117</field>
+        <description>Ignore pfSense rule ID 1000000117.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900509" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000118</field>
+        <description>Ignore pfSense rule ID 1000000118.</description>
+        <options>no_log</options>
+    </rule>
+
+    <rule id="900510" level="0">
+        <decoded_as>pfsense</decoded_as>
+        <field name="tracker">1000000119</field>
+        <description>Ignore pfSense rule ID 1000000119.</description>
+        <options>no_log</options>
+    </rule>
+
+</group>

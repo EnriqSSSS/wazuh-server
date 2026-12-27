@@ -1,0 +1,15 @@
+<decoder name="pfsense">
+    <program_name>filterlog</program_name>
+</decoder>
+
+<decoder name="pfsense-fields">
+    <parent>pfsense</parent>
+    <regex>(\d+),(\d*),(\S*),(\d+),(\S+),(\S+),(\S+),(\S+),(\d+)</regex>
+    <order>rule_number, sub_rule, anchor, tracker, interface, reason, action, direction, ip_version</order>
+</decoder>
+
+<decoder name="pfsense-ports">
+    <parent>pfsense</parent>
+    <regex>(\d+),(\d+),(\S*),(\d+),(\d+)</regex>
+    <order>srcport, dstport, protocol, srcport, dstport</order>
+</decoder>
